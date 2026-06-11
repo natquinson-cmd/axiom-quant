@@ -245,6 +245,65 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 footer .c{font-size:.75rem;color:var(--faint)}
 footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
 
+/* ── pain (14h47) ── */
+.pain{padding:110px 0;background:var(--bg)}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:48px 0 26px}
+@media(max-width:880px){.pain-grid{grid-template-columns:1fr}}
+.pain-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 30px}
+.pain-card .when{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;color:var(--red);border:1px solid rgba(251,113,133,.3);background:rgba(251,113,133,.06);padding:4px 12px;border-radius:100px;display:inline-block;margin-bottom:16px}
+.pain-card h3{font-family:var(--serif);font-size:1.3rem;font-weight:600;margin-bottom:10px}
+.pain-card p{color:var(--muted);font-size:.92rem}
+.pain-card p b{color:var(--text)}
+.pain-resolve{border:1px solid rgba(61,230,164,.25);background:rgba(61,230,164,.05);border-radius:20px;padding:38px 42px}
+.pain-resolve p{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.5;color:var(--text);max-width:880px}
+.pain-resolve p b{color:var(--green);font-style:normal;font-weight:600}
+
+/* ── lettre fondateur ── */
+.letter{background:#FAF6EC;border:1px solid rgba(20,24,30,.12);border-radius:22px;padding:46px 48px;max-width:780px;margin-bottom:60px}
+@media(max-width:700px){.letter{padding:32px 26px}}
+.letter p{font-family:var(--serif);font-weight:300;font-size:1.06rem;line-height:1.8;color:#2A313C;margin-bottom:18px}
+.letter p b{font-weight:600;color:var(--ink)}
+.letter .sig{font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;color:#9A7B3F;margin-top:26px}
+.sub-head{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#9A7B3F;margin:0 0 22px}
+
+/* ── manifeste ── */
+.manif-list{max-width:860px;margin-top:14px}
+.mrow{display:grid;grid-template-columns:84px 1fr;gap:26px;padding:30px 0;border-bottom:1px solid var(--line);align-items:baseline}
+@media(max-width:700px){.mrow{grid-template-columns:50px 1fr;gap:16px}}
+.mrow .n{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.9rem;color:var(--gold)}
+.mrow h3{font-family:var(--serif);font-size:1.3rem;font-weight:600;margin-bottom:8px}
+.mrow p{color:var(--muted);font-size:.93rem;max-width:640px}
+.manif-sig{font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;color:var(--gold);margin-top:34px}
+
+/* ── simulateur ── */
+.simu{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line2);border-radius:22px;padding:38px;margin-bottom:26px}
+.simu h3{font-family:var(--serif);font-size:1.7rem;font-weight:500;margin-bottom:30px}
+.simu h3 em{font-style:italic;font-weight:300;color:var(--gold)}
+.simu-controls{display:grid;grid-template-columns:1fr 1fr auto;gap:34px;align-items:end;margin-bottom:34px}
+@media(max-width:880px){.simu-controls{grid-template-columns:1fr}}
+.sc label{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.sc .val{font-family:var(--mono);font-size:1rem;color:var(--green);font-weight:600;margin-left:10px;text-transform:none;letter-spacing:0}
+input[type=range].sl{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;background:rgba(232,228,216,.12);outline:none}
+input[type=range].sl::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--green);cursor:pointer;box-shadow:0 0 14px rgba(61,230,164,.5)}
+input[type=range].sl::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--green);cursor:pointer;border:none}
+.simu-res{display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:30px}
+.simu-res .arrow{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1.1rem}
+.simu-res .big{font-family:var(--serif);font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:600;color:var(--green);font-variant-numeric:tabular-nums}
+.simu-chips{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.simu-note{font-size:.7rem;color:var(--faint);margin-top:18px;max-width:640px}
+
+/* ── compteur fondateurs ── */
+.meter{height:7px;background:rgba(232,228,216,.08);border-radius:6px;overflow:hidden;margin:4px 0 8px}
+.meter .fillm{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--gold),#E8CD8F);width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.meter-lab{font-family:var(--mono);font-size:.68rem;color:var(--gold);letter-spacing:.06em;margin-bottom:18px}
+
+/* ── relevé ── */
+.releve{margin-top:38px;display:flex;justify-content:space-between;align-items:center;gap:26px;background:linear-gradient(160deg,rgba(61,230,164,.08),var(--card));border:1px solid rgba(61,230,164,.28);border-radius:20px;padding:32px 36px;flex-wrap:wrap}
+.releve h3{font-family:var(--serif);font-size:1.45rem;font-weight:600;margin-bottom:6px}
+.releve p{color:var(--muted);font-size:.9rem;max-width:520px}
+.hero-tertiary{display:inline-block;margin-top:18px;font-size:.82rem;color:var(--muted);border-bottom:1px dashed var(--faint);padding-bottom:2px;transition:color .2s,border-color .2s}
+.hero-tertiary:hover{color:var(--green);border-color:var(--green)}
+
 /* ── modal ── */
 .modal-bg{position:fixed;inset:0;background:rgba(4,6,10,.8);backdrop-filter:blur(8px);z-index:200;display:none;align-items:center;justify-content:center;padding:24px}
 .modal-bg.open{display:flex}
@@ -277,7 +336,8 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
     <nav class="nav">
       <a href="#resultats">Résultats</a>
       <a href="#reel">Compte réel</a>
-      <a href="#methode">Méthode</a>
+      <a href="#methode">L'ingénieur</a>
+      <a href="#manifeste">Manifeste</a>
       <a href="#signaux">Signaux</a>
       <a href="#tarifs">Tarifs</a>
       <a href="#faq">FAQ</a>
@@ -298,6 +358,7 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
       <button class="btn btn-s btn-l" onclick="openModal('hero')">Recevoir les signaux →</button>
       <a class="btn btn-ghost" href="#reel">Voir le compte réel</a>
     </div>
+    <div class="rv d4"><a class="hero-tertiary" href="#" onclick="openModal('releve');return false">Pas encore prêt ? → Recevez « Le Relevé » mensuel gratuit</a></div>
     <div class="hero-stats rv d4">
       <div class="hstat"><div class="v green">+84,3 %<span style="font-size:.55em;color:var(--muted)"> /an</span></div><div class="l">Backtest composé</div><div class="s">mode réinvestissement</div></div>
       <div class="hstat"><div class="v">−4,4 %</div><div class="l">Drawdown max</div><div class="s">backtest taille fixe, 102 mois</div></div>
@@ -308,6 +369,23 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
 
 <!-- ═══════════ TICKER ═══════════ -->
 <div class="ticker"><div class="ticker-inner" id="ticker"></div></div>
+
+<!-- ═══════════ LE VRAI ENNEMI (14h47) ═══════════ -->
+<section id="probleme" class="pain">
+  <div class="wrap">
+    <div class="eyebrow rv">Le vrai ennemi</div>
+    <h2 class="sec-title rv d1" style="margin-top:22px">Ce ne sont pas les marchés qui vident les comptes.<br><em>C'est 14 h 47.</em></h2>
+    <p class="sec-intro rv d2" style="margin-top:18px">14 h 47 : une position ouverte, en perte, qui vous regarde. Ce qui se passe dans votre tête pendant les trente secondes suivantes peut décider de votre année. Si vous avez déjà tradé, vous connaissez ces moments par cœur. Si vous n'avez jamais tradé — tant mieux : <strong>vous n'aurez rien à désapprendre.</strong></p>
+    <div class="pain-grid rv d2">
+      <div class="pain-card"><span class="when">14 h 47</span><h3>Le trade de la revanche</h3><p>Vous venez de perdre 300 €. Vous doublez la taille « pour vous refaire ». Le marché ne sait même pas que vous existez — votre compte, lui, s'en souviendra.</p></div>
+      <div class="pain-card"><span class="when">15 h 12</span><h3>La sortie de soulagement</h3><p>+150 €, vous encaissez, soulagé. Le 8 mai, notre algorithme a tenu exactement ce genre de position pendant six heures — soldée à <b>+960 €</b>. Lui ne connaît pas le soulagement.</p></div>
+      <div class="pain-card"><span class="when">13 h 45</span><h3>L'hésitation</h3><p>Le signal était bon, vous n'avez pas cliqué. Alors vous prenez le suivant sans réfléchir — le mauvais. L'indécision finit toujours par se payer, deux fois.</p></div>
+    </div>
+    <div class="pain-resolve rv">
+      <p>L'algorithme ne connaît ni la peur, ni l'espoir, ni la revanche. À 14 h 47, il applique la règle — <b>c'est sa seule compétence surhumaine</b>, et après 102 mois de données, c'est la seule qui compte.</p>
+    </div>
+  </div>
+</section>
 
 <!-- ═══════════ 01 BACKTEST ═══════════ -->
 <section id="resultats">
@@ -337,6 +415,34 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
         <h4><span>Lecture du profil</span></h4>
         <div class="profile-read" id="profileRead"></div>
       </div>
+    </div>
+
+    <div class="simu rv" style="margin-top:26px">
+      <h3>Et si <em>vous</em> aviez commencé&nbsp;?</h3>
+      <div class="simu-controls">
+        <div class="sc">
+          <label>Capital de départ<span class="val" id="simCapLab">10 000 €</span></label>
+          <input type="range" class="sl" id="simCap" min="1000" max="100000" step="1000" value="10000" oninput="simRender()" aria-label="Capital de départ">
+        </div>
+        <div class="sc">
+          <label>Début<span class="val" id="simYearLab">janvier 2020</span></label>
+          <input type="range" class="sl" id="simYear" min="2018" max="2025" step="1" value="2020" oninput="simRender()" aria-label="Année de début">
+        </div>
+        <div class="sc">
+          <label>Profil</label>
+          <div class="tabs" style="margin:0"><button class="tab on" id="simTabR" onclick="simSetMode('reinvest')">Composé</button><button class="tab" id="simTabF" onclick="simSetMode('fixed')">Taille fixe</button></div>
+        </div>
+      </div>
+      <div class="simu-res">
+        <span class="arrow">aujourd'hui, ce serait…</span>
+        <span class="big" id="simRes">—</span>
+      </div>
+      <div class="simu-chips">
+        <span class="chip" id="simMult"></span>
+        <span class="chip" id="simDD"></span>
+        <span class="chip" id="simMonths"></span>
+      </div>
+      <p class="simu-note">Backtest sur la période choisie (jusqu'à mai 2026), hors frais. Les performances passées ne préjugent pas de l'avenir — c'est précisément pour ça que nous tradons aussi en réel, sous vos yeux.</p>
     </div>
 
     <p class="foot-note rv">Méthodologie : capital initial de 10 000 € réparti à parts égales entre les stratégies DAX 40 et NASDAQ 100, composition mensuelle des rendements. Le mode « réinvestissement » fait croître la taille des positions avec le capital ; le mode « taille fixe » conserve des positions calibrées sur le capital initial. Résultats de backtest hors frais de courtage — ils ne constituent pas une promesse de gains futurs.</p>
@@ -372,14 +478,29 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
     <div class="honesty rv">
       <p><strong>Pourquoi montrer les mois rouges ?</strong> Parce qu'ils existent — chez nous comme chez n'importe quel trader honnête. Janvier a fini à −84 €, juin a mal commencé. Ce qui compte, c'est la moyenne sur la durée : c'est exactement ce qu'un algorithme discipliné sait défendre, et ce qu'un humain sous pression ne tient presque jamais.</p>
     </div>
+
+    <div class="releve rv">
+      <div>
+        <h3>📬 Pas encore prêt ? Recevez « Le Relevé ».</h3>
+        <p>Chaque début de mois : le P&amp;L réel du mois écoulé, le trade marquant, ce que la machine a bien — ou mal — fait. Gratuit, zéro spam, désinscription en un clic.</p>
+      </div>
+      <button class="btn btn-s btn-l" onclick="openModal('releve')">Recevoir le Relevé gratuit</button>
+    </div>
   </div>
 </section>
 
 <!-- ═══════════ 03 MÉTHODE ═══════════ -->
 <section id="methode" class="method">
   <div class="wrap">
-    <div class="sec-head rv"><span class="sec-num">03</span><h2 class="sec-title">Des gains ambitieux,<br><em>obtenus de façon ennuyeuse.</em></h2></div>
-    <p class="sec-intro rv d1">Pas de paris, pas d'intuition, pas de nuit blanche. L'algorithme applique les mêmes règles depuis 2017 — c'est précisément ce qui rend la performance reproductible.</p>
+    <div class="sec-head rv"><span class="sec-num">03</span><h2 class="sec-title">L'ingénieur,<br><em>pas le gourou.</em></h2></div>
+    <div class="letter rv d1">
+      <p>Je m'appelle <b>Nat</b>. Je suis ingénieur data — le genre de personne qui ne croit un chiffre que lorsqu'il est vérifiable.</p>
+      <p>Cet algorithme n'a pas été conçu pour être vendu. Je l'ai construit pour répondre à une question qui m'obsédait : <b>que se passe-t-il quand on retire complètement l'humain de l'équation ?</b> Des années à écrire des règles, les tester, les jeter, les réécrire — jusqu'à ce que les données répondent. Les règles n'ont pas bougé depuis décembre 2017 : 102 mois de validation, 8 années sur 8 positives en backtest.</p>
+      <p>Puis j'ai fait ce qu'un backtest ne fera jamais : <b>j'y ai mis mon propre argent.</b> Depuis décembre 2025, chaque signal passe sur mon compte réel — et chaque mois, je publie le relevé, vert ou rouge.</p>
+      <p>J'utilise l'IA pour auditer et surveiller la machine, jamais pour improviser ses décisions. Et je ne vous promets rien, sinon ceci : vous verrez exactement ce que je vois, parce que vous recevrez exactement ce que je trade.</p>
+      <div class="sig">— NAT · FONDATEUR D'AXIOM QUANT</div>
+    </div>
+    <div class="sub-head rv">La méthode, en quatre règles — des gains ambitieux, obtenus de façon ennuyeuse</div>
     <div class="pillars rv d2">
       <div class="pillar">
         <div class="num">I.</div>
@@ -409,10 +530,26 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
   </div>
 </section>
 
-<!-- ═══════════ 04 SIGNAUX ═══════════ -->
+<!-- ═══════════ 04 MANIFESTE ═══════════ -->
+<section id="manifeste">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-num">04</span><h2 class="sec-title">Cinq engagements.<br><em>Écrits, datés, publics.</em></h2></div>
+    <p class="sec-intro rv d1">Le marché des signaux a un problème de confiance — et il l'a mérité. Voici ce à quoi nous nous engageons, et ce que vous devriez exiger de quiconque prétend vous faire gagner de l'argent.</p>
+    <div class="manif-list rv d2">
+      <div class="mrow"><span class="n">I.</span><div><h3>Tout publier, chaque mois</h3><p>Les mois verts comme les rouges. Le relevé du mois écoulé est publié au début du mois suivant — quoi qu'il contienne.</p></div></div>
+      <div class="mrow"><span class="n">II.</span><div><h3>Zéro promesse de gains</h3><p>Personne ne peut garantir un rendement futur. Celui qui vous le promet vous ment. Fuyez-le — nous y compris.</p></div></div>
+      <div class="mrow"><span class="n">III.</span><div><h3>Manger notre propre cuisine</h3><p>Chaque signal diffusé est exécuté sur notre compte réel, en argent réel. Si la machine se trompe, nous perdons avec vous.</p></div></div>
+      <div class="mrow"><span class="n">IV.</span><div><h3>Un historique inviolable</h3><p>Aucun trade effacé, aucune statistique embellie, aucune capture d'écran opportune. Les données brutes font foi — elles sont datées et conservées.</p></div></div>
+      <div class="mrow"><span class="n">V.</span><div><h3>Partir en un clic</h3><p>Sans engagement, sans rétention, sans culpabilisation. Un service qui doit vous enfermer pour vous garder ne mérite pas de vous garder.</p></div></div>
+    </div>
+    <p class="manif-sig rv">SIGNÉ : NAT · FONDATEUR — JUIN 2026</p>
+  </div>
+</section>
+
+<!-- ═══════════ 05 SIGNAUX ═══════════ -->
 <section id="signaux">
   <div class="wrap">
-    <div class="sec-head rv"><span class="sec-num">04</span><h2 class="sec-title">Vous recevez le signal.<br><em>Vous copiez. C'est tout.</em></h2></div>
+    <div class="sec-head rv"><span class="sec-num">05</span><h2 class="sec-title">Vous recevez le signal.<br><em>Vous copiez. C'est tout.</em></h2></div>
     <p class="sec-intro rv d1">Aucune compétence en analyse technique requise. Si vous savez passer un ordre chez votre broker, vous savez utiliser Axiom Quant.</p>
 
     <div class="steps rv d2">
@@ -449,7 +586,7 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
 <!-- ═══════════ 05 TARIFS ═══════════ -->
 <section id="tarifs">
   <div class="wrap">
-    <div class="sec-head rv"><span class="sec-num">05</span><h2 class="sec-title">Moins cher qu'une <em>mauvaise décision.</em></h2></div>
+    <div class="sec-head rv"><span class="sec-num">06</span><h2 class="sec-title">Moins cher qu'une <em>mauvaise décision.</em></h2></div>
     <p class="sec-intro rv d1">Un seul service, tous les signaux, aucune option cachée. Sur notre compte réel, <strong>un seul bon trade a payé plus d'un an d'abonnement</strong>.</p>
     <div class="plans rv d2">
       <div class="plan">
@@ -486,6 +623,8 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
         <p class="why">Les 25 premiers membres gardent ce tarif à vie, quoi qu'il arrive.</p>
         <div class="price">49 €<small> /mois</small></div>
         <div class="per">tarif bloqué à vie · sans engagement</div>
+        <div class="meter"><div class="fillm" id="fondFill"></div></div>
+        <div class="meter-lab" id="fondLab">25 places</div>
         <ul>
           <li>Tout le plan Annuel inclus</li>
           <li>Tarif gelé définitivement</li>
@@ -502,10 +641,11 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
 <!-- ═══════════ 06 FAQ ═══════════ -->
 <section id="faq" style="padding-top:40px">
   <div class="wrap">
-    <div class="sec-head rv"><span class="sec-num">06</span><h2 class="sec-title">Les questions <em>légitimes.</em></h2></div>
+    <div class="sec-head rv"><span class="sec-num">07</span><h2 class="sec-title">Les questions <em>légitimes.</em></h2></div>
     <div class="faq-list rv d1">
       <details class="faq"><summary>Quel capital faut-il pour commencer ?<span class="ic">+</span></summary><div class="a">Les tailles de position sont exprimées <b>en % du capital</b> : la méthode fonctionne à l'identique avec 2 000 € ou 200 000 €. Nous recommandons de commencer avec un capital dont vous n'avez pas besoin au quotidien — et beaucoup de nos choix (intraday, pertes coupées vite) visent justement à protéger ce capital.</div></details>
       <details class="faq"><summary>Combien de temps cela demande-t-il chaque jour ?<span class="ic">+</span></summary><div class="a"><b>Quelques minutes.</b> Les signaux arrivent surtout entre 13 h et 16 h (Paris), environ 6 fois par semaine. Vous copiez l'ordre en moins de 2 minutes ; la sortie vous est notifiée. Pas de graphiques à analyser, pas d'écran à surveiller.</div></details>
+      <details class="faq"><summary>Si l'algorithme gagne, pourquoi vendre les signaux ?<span class="ic">+</span></summary><div class="a">La question qui tue — et elle est saine. Trois raisons. <b>Un :</b> diffuser un signal ne nous coûte rien et n'enlève rien à nos trades — le DAX et le NASDAQ absorbent des milliards par jour. <b>Deux :</b> un revenu d'abonnement est plus régulier que les marchés, ce qui nous évite de sur-trader pour payer les factures. <b>Trois :</b> publier nos relevés chaque mois nous impose une discipline qu'aucun trader isolé ne tient seul. Et retournez la question à n'importe quel vendeur de signaux : s'il ne trade pas son propre argent sur ses propres signaux, vous avez votre réponse.</div></details>
       <details class="faq"><summary>Vais-je gagner autant que le backtest ?<span class="ic">+</span></summary><div class="a">Personne ne peut vous le garantir — <b>et fuyez quiconque vous le promet</b>. Le backtest montre le comportement de la stratégie sur 8,5 ans ; notre compte réel montre son comportement aujourd'hui (+16,7 % en ~6 mois). Vos résultats dépendront de votre exécution, de votre broker et des conditions de marché. Les mois rouges font partie du jeu : nous les publions.</div></details>
       <details class="faq"><summary>Chez quel broker dois-je être ?<span class="ic">+</span></summary><div class="a">Celui que vous voulez, du moment qu'il propose les CFD (ou futures/ETF à votre convenance) sur le <b>DAX 40 et le NASDAQ 100</b> : IG, XTB, Saxo, Interactive Brokers… Nous exécutons nos propres signaux chez IG, mais le service est 100 % indépendant du broker.</div></details>
       <details class="faq"><summary>Est-ce un conseil en investissement ?<span class="ic">+</span></summary><div class="a">Non. Axiom Quant diffuse <b>l'information des signaux générés par son algorithme</b>, à titre informatif et pédagogique. Ce n'est pas un conseil personnalisé : vous restez seul décisionnaire et responsable de vos opérations. Si votre situation l'exige, consultez un conseiller agréé.</div></details>
@@ -520,6 +660,7 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
     <h2>Le prochain signal partira<br><em>avec ou sans vous.</em></h2>
     <p>Rejoignez la liste — nous vous répondons sous 24 h avec les modalités d'accès. Les 25 places Fondateurs partent dans l'ordre d'arrivée.</p>
     <button class="btn btn-s btn-l" onclick="openModal('final')">Recevoir les signaux →</button>
+    <div><a class="hero-tertiary" href="#" onclick="openModal('releve');return false">ou simplement recevoir le Relevé mensuel gratuit →</a></div>
   </div>
 </div>
 
@@ -545,12 +686,13 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
   <div class="modal">
     <button class="x" onclick="closeModal()" aria-label="Fermer">×</button>
     <div id="modalForm">
-      <h3>Rejoindre Axiom Quant</h3>
-      <p class="sub">Laissez votre e-mail — nous revenons vers vous <b>sous 24 h</b> avec les modalités d'accès et le lien de paiement sécurisé.</p>
+      <h3 id="modalTitle">Rejoindre Axiom Quant</h3>
+      <p class="sub" id="modalSub">Laissez votre e-mail — nous revenons vers vous <b>sous 24 h</b> avec les modalités d'accès et le lien de paiement sécurisé.</p>
       <label for="fName">Prénom</label>
       <input type="text" id="fName" placeholder="Votre prénom" autocomplete="given-name">
       <label for="fEmail">E-mail *</label>
       <input type="email" id="fEmail" placeholder="vous@exemple.fr" autocomplete="email" required>
+      <div id="planRow">
       <label for="fPlan">Formule souhaitée</label>
       <select id="fPlan">
         <option>Fondateurs — 49€/mois à vie</option>
@@ -558,15 +700,16 @@ footer .links{display:flex;gap:22px;font-size:.75rem;color:var(--muted)}
         <option>Mensuel — 89€/mois</option>
         <option>Je ne sais pas encore</option>
       </select>
-      <input type="text" id="fWeb" class="hp" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="text" id="fWeb" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn-s send" id="sendBtn" onclick="submitLead()">Réserver mon accès →</button>
       <div class="err" id="formErr">Merci d'indiquer un e-mail valide.</div>
       <p class="priv">Aucun spam. Votre e-mail ne sert qu'à vous recontacter au sujet d'Axiom Quant.</p>
     </div>
     <div class="ok" id="modalOk">
       <div class="ic">📡</div>
-      <h4>Vous êtes sur la liste.</h4>
-      <p>Nous revenons vers vous sous 24 h.<br>Vérifiez vos spams si besoin — et à très vite.</p>
+      <h4 id="okTitle">Vous êtes sur la liste.</h4>
+      <p id="okMsg">Nous revenons vers vous sous 24 h. Vérifiez vos spams si besoin — et à très vite.</p>
     </div>
   </div>
 </div>
@@ -608,7 +751,8 @@ const MONTHS_REAL = [
 const TICKS = [
   ['MAI 2026','+612 € réel'],['AVR 2026','+538 € réel'],['MARS 2026','+751 € réel'],['FÉVR 2026','+2 248 € réel'],
   ['ARGENT RÉEL','+16,7 % en ~6 mois'],['BACKTEST 8,5 ANS','8/8 années positives'],['MOIS VERTS','75,5 % (taille fixe)'],
-  ['DRAWDOWN MAX','−4,4 % (taille fixe)'],['PROFIT FACTOR','6,96 mensuel'],['SIGNAUX','≈ 6 / semaine'],['EXÉCUTION','< 2 min chez votre broker']
+  ['DRAWDOWN MAX','−4,4 % (taille fixe)'],['PROFIT FACTOR','6,96 mensuel'],['SIGNAUX','≈ 6 / semaine'],['EXÉCUTION','< 2 min chez votre broker'],
+  ['RÈGLES','inchangées depuis déc. 2017'],['PROMESSES','zéro — des relevés, point']
 ];
 
 /* ════════════ HELPERS DOM ════════════ */
@@ -799,12 +943,19 @@ document.querySelectorAll('.chart-card').forEach(n=>io.observe(n));
 
 /* ── modal + leads Firebase ── */
 const FB_URL='https://portfolio-dashboard-f0c69-default-rtdb.firebaseio.com/signalsLeads.json';
-let openedAt=0;
+let openedAt=0, leadType='acces';
 function openModal(plan){
+  leadType = plan==='releve' ? 'releve' : 'acces';
+  $('planRow').style.display = leadType==='releve' ? 'none' : 'block';
+  $('modalTitle').textContent = leadType==='releve' ? 'Recevoir « Le Relevé »' : 'Rejoindre Axiom Quant';
+  $('modalSub').textContent = leadType==='releve'
+    ? 'Chaque début de mois : le P&L réel du mois écoulé, le trade marquant, zéro spam. Gratuit, désinscription en un clic.'
+    : 'Laissez votre e-mail — nous revenons vers vous sous 24 h avec les modalités d\'accès et le lien de paiement sécurisé.';
+  $('sendBtn').textContent = leadType==='releve' ? 'Recevoir le Relevé →' : 'Réserver mon accès →';
   $('modalBg').classList.add('open');
   $('modalForm').style.display='block'; $('modalOk').style.display='none';
   openedAt=Date.now();
-  if(plan&&plan!=='hero'&&plan!=='final'&&plan!=='contact'){
+  if(plan&&plan!=='hero'&&plan!=='final'&&plan!=='contact'&&plan!=='releve'){
     const sel=$('fPlan');
     [...sel.options].forEach(o=>{ if(o.text===plan) sel.value=o.text; });
   }
@@ -821,16 +972,63 @@ async function submitLead(){
   const btn=$('sendBtn'); btn.disabled=true; btn.textContent='Envoi…';
   try{
     await fetch(FB_URL,{method:'POST',body:JSON.stringify({
-      email, name:$('fName').value.trim(), plan:$('fPlan').value,
+      email, name:$('fName').value.trim(),
+      type:leadType,
+      plan:leadType==='releve' ? 'Relevé mensuel' : $('fPlan').value,
       date:new Date().toISOString(),
       secsOnPage:Math.round((Date.now()-openedAt)/1000)
     })});
+    $('okTitle').textContent = leadType==='releve' ? 'C\'est noté.' : 'Vous êtes sur la liste.';
+    $('okMsg').textContent = leadType==='releve'
+      ? 'Premier Relevé dans votre boîte au début du mois prochain. D\'ici là, la machine continue de trader.'
+      : 'Nous revenons vers vous sous 24 h. Vérifiez vos spams si besoin — et à très vite.';
     $('modalForm').style.display='none'; $('modalOk').style.display='block';
   }catch(err){
     $('formErr').textContent='Erreur réseau — réessayez dans un instant.'; $('formErr').style.display='block';
   }
-  btn.disabled=false; btn.textContent='Réserver mon accès →';
+  btn.disabled=false; btn.textContent = leadType==='releve' ? 'Recevoir le Relevé →' : 'Réserver mon accès →';
 }
+
+/* ── simulateur « Et si vous aviez commencé ? » ── */
+const SIM={mode:'reinvest'};
+function simSetMode(m){
+  SIM.mode=m;
+  $('simTabR').classList.toggle('on',m==='reinvest');
+  $('simTabF').classList.toggle('on',m==='fixed');
+  simRender();
+}
+function simRender(){
+  const cap=+$('simCap').value, year=+$('simYear').value;
+  const eq=SIM.mode==='reinvest'?EQ_REINV:EQ_FIXED;
+  const startIdx=1+12*(year-2018);          /* eq[1+12k] = capital au 1er janvier (2018+k) */
+  const slice=eq.slice(startIdx);
+  const factor=slice[slice.length-1]/slice[0];
+  let peak=slice[0],dd=0;
+  slice.forEach(v=>{ peak=Math.max(peak,v); dd=Math.min(dd,(v-peak)/peak*100); });
+  $('simCapLab').textContent=fmtEur(cap)+' €';
+  $('simYearLab').textContent='janvier '+year;
+  $('simRes').textContent=fmtEur(Math.round(cap*factor))+' €';
+  $('simMult').textContent='capital ×'+factor.toLocaleString('fr-FR',{maximumFractionDigits:factor>=10?0:1});
+  $('simDD').textContent='pire repli du parcours : −'+Math.abs(dd).toLocaleString('fr-FR',{maximumFractionDigits:1})+' %';
+  $('simMonths').textContent=(slice.length-1)+' mois de backtest';
+}
+/* défauts déterministes (Chrome restaure parfois l'état des sliders au rechargement) */
+$('simCap').value=10000; $('simYear').value=2020;
+simRender();
+
+/* ── compteur Fondateurs : places réellement réservées (Firebase) ── */
+(async function(){
+  const lab=$('fondLab'), fill=$('fondFill');
+  try{
+    const r=await fetch(FB_URL); const data=await r.json();
+    const emails=new Set();
+    if(data) Object.values(data).forEach(l=>{ if((l.plan||'').indexOf('Fondateurs')===0&&l.email) emails.add(l.email.toLowerCase()); });
+    const taken=Math.min(emails.size,25), left=25-taken;
+    if(taken===0){ lab.textContent='25 places disponibles — aucune réservée pour l\'instant'; }
+    else{ lab.textContent=taken+' réservée'+(taken>1?'s':'')+' · '+(left>0?left+' restante'+(left>1?'s':''):'complet'); }
+    requestAnimationFrame(()=>{ fill.style.width=(taken/25*100)+'%'; });
+  }catch(e){ lab.textContent='25 places — premiers arrivés, premiers servis'; }
+})();
 </script>
 </body>
 </html>
